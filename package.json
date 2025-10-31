@@ -1,0 +1,15 @@
+{
+  "name": "rbac-jwt-api",
+  "version": "1.0.0",
+  "description": "Node.js + Express app demonstrating Role-Based Access Control (RBAC) with JWT",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
